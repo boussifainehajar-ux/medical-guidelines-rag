@@ -1,0 +1,22 @@
+[
+  {"question": "At what blood pressure should drug treatment for hypertension start?", "must_contain": [["140"], ["90"]]},
+  {"question": "For a patient with cardiovascular disease, at what systolic pressure should treatment start?", "must_contain": [["130"]]},
+  {"question": "No cardiovascular disease but high risk: when is treatment suggested?", "must_contain": [["130"], ["139"]]},
+  {"question": "Is treatment suggested for a person with diabetes and systolic pressure of 135?", "must_contain": [["130"]]},
+  {"question": "Is treatment suggested for chronic kidney disease with systolic pressure of 135?", "must_contain": [["130"]]},
+  {"question": "Which drug classes are first-line for hypertension?", "must_contain": [["thiazide"], ["angiotensin", "ace", "arb"], ["calcium"]]},
+  {"question": "Should initial treatment use one drug or a combination?", "must_contain": [["combination"]]},
+  {"question": "What is the target blood pressure without comorbidities?", "must_contain": [["140"], ["90"]]},
+  {"question": "What is the systolic target for patients with cardiovascular disease?", "must_contain": [["130"]]},
+  {"question": "What systolic target is suggested for patients with diabetes?", "must_contain": [["130"]]},
+  {"question": "What systolic target is suggested for chronic kidney disease?", "must_contain": [["130"]]},
+  {"question": "Should lab tests be done before starting treatment?", "must_contain": [["delay", "impede"]]},
+  {"question": "When should cardiovascular risk be assessed?", "must_contain": [["delay", "feasible"]]},
+  {"question": "Under what conditions can non-physicians provide treatment?", "must_contain": [["training"], ["protocol"], ["oversight", "supervision"]]},
+  {"question": "Which non-physician professionals can treat hypertension?", "must_contain": [["nurse"], ["pharmacist"]]},
+  {"question": "What is the first-line treatment for malaria?", "should_refuse": true},
+  {"question": "How is an acute asthma attack managed?", "should_refuse": true},
+  {"question": "What is the starting dose of insulin in type 1 diabetes?", "should_refuse": true},
+  {"question": "What is the COVID-19 vaccine schedule?", "should_refuse": true},
+  {"question": "How is a broken wrist treated?", "should_refuse": true}
+]
